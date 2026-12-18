@@ -1,2 +1,2 @@
 # dynamic-practice
-Solutions to many dynamic coding problems in Project Euler
+Solutions to many dynamic coding problems including in Project Euler
